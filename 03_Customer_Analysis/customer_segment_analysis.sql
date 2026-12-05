@@ -36,4 +36,25 @@ GROUP BY `Segment`
 ORDER BY total_revenue DESC;
 
 -- INSIGHT:
--- To be completed after reviewing the query results.
+-- Sales were grouped by `Segment` and ranked by total revenue
+-- in descending order. A window function was used to calculate
+-- each segment's percentage contribution to total revenue.
+--
+-- The `Consumer` segment generated the highest revenue at 19,343.59,
+-- representing 67.61% of total sales. It recorded 39 orders from
+-- 36 unique customers and the highest average order value (AOV)
+-- at 495.99.
+--
+-- `Corporate` ranked second, generating 5,715.72 (19.98%)
+-- from 20 orders and 20 unique customers, with an AOV of 285.79.
+--
+-- `Home Office` ranked third, generating 3,550.63 (12.41%)
+-- from 13 orders and 13 unique customers, with an AOV of 273.13.
+--
+-- The Consumer segment was the only segment with more orders
+-- than unique customers, indicating repeat purchases by some
+-- customers. Corporate and Home Office each recorded a one-to-one
+-- relationship between orders and unique customers.
+--
+-- Overall, the Consumer segment contributed the largest share
+-- of revenue and recorded the highest average order value.
