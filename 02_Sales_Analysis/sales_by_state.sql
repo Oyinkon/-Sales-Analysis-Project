@@ -36,9 +36,24 @@ GROUP BY `State`
 ORDER BY total_revenue DESC;
 
 -- INSIGHT:
--- Calculated annual revenue and year-over-year (YoY) growth from 2015 to 2018 using the `yearly_sales`
--- CTE and `LAG()` window function (with `NULLIF` protecting against division by zero). Starting from
--- a 2015 baseline of 7,740.39 (`NULL` prior-year comparison), revenue surged +41.30% (+3,196.50) to
--- a 4-year peak of 10,936.89 in 2016. Performance then reversed sharply, falling -33.64% (-3,679.25)
--- to 7,257.64 in 2017 and plunging -63.14% (-4,582.63) to 2,675.02 in 2018—representing an overall
--- 75.54% decline from the 2016 peak.
+-- Revenue across the 26 active states is concentrated among a few
+-- leading states. California generated the highest revenue at 6,019.33
+-- (21.04%), followed by Pennsylvania at 3,476.75 (12.15%) and
+-- Texas at 3,424.96 (11.97%).
+--
+-- Together, these three states contributed 45.16% of total revenue.
+-- The top five states, including New York (1,843.41) and Illinois
+-- (1,710.71), accounted for 57.58% of total revenue.
+--
+-- California recorded the highest order volume with 13 orders
+-- and an AOV of 463.03. Pennsylvania ranked second in revenue
+-- despite having only 3 orders, recording the highest state AOV
+-- at 1,158.92. Kentucky (993.90) and Missouri (839.43) also
+-- recorded high average order values.
+--
+-- In contrast, Minnesota generated 290.65 from 5 orders,
+-- with an AOV of 58.13, while Oregon recorded the lowest revenue
+-- at 5.68 (0.02% of total revenue).
+--
+-- These results show that high revenue can be driven by either
+-- a larger number of orders or a higher average order value.
