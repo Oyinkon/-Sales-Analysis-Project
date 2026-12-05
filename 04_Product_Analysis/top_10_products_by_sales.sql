@@ -36,4 +36,36 @@ ORDER BY total_sales DESC
 LIMIT 10;
 
 -- INSIGHT:
--- To be completed after reviewing the query results.
+-- The top 10 products were ranked strictly by total sales
+-- in descending order.
+--
+-- Together, these 10 products generated 13,492.64,
+-- representing 47.16% of total dataset revenue (28,609.94).
+-- Eight of the ten products generated their revenue from
+-- just one order, showing that high product revenue did not
+-- necessarily depend on repeated purchases.
+--
+-- `Riverside Palais Royal Lawyers Bookcase, Royale Cherry Finish`
+-- (FUR-BO-10004834) ranked first, generating 3,083.43 from
+-- one order. It was followed by `Bretford CR4500 Series Slim
+-- Rectangular Table` (FUR-TA-10000577), with 2,002.21 from
+-- two orders, and `Chromcraft Rectangular Conference Tables`
+-- (FUR-TA-10001539), with 1,706.18 from one order.
+--
+-- These three products generated a combined 6,791.82,
+-- accounting for 23.74% of total revenue.
+--
+-- Technology contributed four products to the top 10,
+-- generating a combined 3,946.06. These included GE 30524EE4,
+-- AT&T CL83451, Konftel 250 Conference Phone, and
+-- Mitel 5320 IP Phone VoIP Phone.
+--
+-- Office Supplies contributed three products, led by the
+-- Hunt BOSTON Model 1606 Electric Pencil Sharpener (1,113.02),
+-- followed by Safco Industrial Wire Shelving (902.31)
+-- and Sanyo 2.5 Cubic Foot Mid-Size Office Refrigerators (839.43).
+--
+-- Overall, the results show that a relatively small group
+-- of products generated nearly half of total revenue, with
+-- Furniture products featuring prominently among the
+-- highest-revenue items.
