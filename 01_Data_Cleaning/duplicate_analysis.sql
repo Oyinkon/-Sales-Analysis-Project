@@ -21,7 +21,6 @@ WITH duplicate_cte AS (
     SELECT *,
         ROW_NUMBER() OVER (
             PARTITION BY
-                `row id`,
                 `order id`,
                 `order date`,
                 `ship date`,
@@ -48,5 +47,13 @@ SELECT *
 FROM duplicate_cte
 WHERE row_num > 1;
 
+
 -- INSIGHT:
--- To be completed after reviewing the query results.
+-- The `Row ID` column was initially included in the PARTITION BY clause.
+-- However, it was removed because each record has its own row identifier,
+-- which could prevent the detection of duplicate business transactions.
+-- Duplicate analysis was then performed using the remaining transaction
+-- attributes, from `Order ID` to `Sales`.
+-- The query returned no duplicate records, indicating that no duplicates
+-- were found at the selected transaction level.
+
