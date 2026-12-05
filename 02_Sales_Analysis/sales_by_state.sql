@@ -36,10 +36,9 @@ GROUP BY `State`
 ORDER BY total_revenue DESC;
 
 -- INSIGHT:
--- Across all 26 active states in `train_cleaning`, revenue is heavily concentrated: the top 3
--- states—California (6,019.33; 21.04%), Pennsylvania (3,476.75; 12.15%), and Texas (3,424.96;
--- 11.97%)—account for 45.16% of total revenue, while the top 5 (adding New York at 1,843.41 and
--- Illinois at 1,710.71) generate 57.58%. California leads on order volume (13 orders, 463.03 AOV),
--- whereas Pennsylvania ranks #2 on just 3 orders due to the dataset's highest state AOV (1,158.92),
--- followed by Kentucky (993.90 AOV) and Missouri (839.43 AOV). Conversely, Minnesota records 5
--- orders yet generates only 290.65 (58.13 AOV), and Oregon sits at the bottom with 5.68 (0.02%).
+-- Calculated annual revenue and year-over-year (YoY) growth from 2015 to 2018 using the `yearly_sales`
+-- CTE and `LAG()` window function (with `NULLIF` protecting against division by zero). Starting from
+-- a 2015 baseline of 7,740.39 (`NULL` prior-year comparison), revenue surged +41.30% (+3,196.50) to
+-- a 4-year peak of 10,936.89 in 2016. Performance then reversed sharply, falling -33.64% (-3,679.25)
+-- to 7,257.64 in 2017 and plunging -63.14% (-4,582.63) to 2,675.02 in 2018—representing an overall
+-- 75.54% decline from the 2016 peak.
