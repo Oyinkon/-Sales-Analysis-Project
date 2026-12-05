@@ -36,5 +36,12 @@ FROM train1;
 SELECT *
 FROM train_cleaning;
 
+
 -- INSIGHT:
--- To be completed after reviewing the dataset.
+-- The original dataset (`train1`) was inspected to understand its structure,
+-- column types, and record volume before cleaning.
+-- A separate copy (`train_cleaning`) was created to preserve the original
+-- dataset and support safe data cleaning and validation.
+-- Specific observations from the initial data inspection should be added
+-- after reviewing the query results.
+
