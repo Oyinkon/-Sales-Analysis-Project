@@ -25,5 +25,14 @@ WHERE state = 'california';
 SELECT `Order Date`
 FROM train_cleaning;
 
+
 -- INSIGHT:
--- To be completed after reviewing the query results.
+-- Filtering the dataset by California returned records from cities
+-- including Los Angeles, San Francisco, Roseville, and Pasadena.
+-- The records include Consumer, Corporate, and Home Office customers
+-- across different years, from 2015 to 2018.
+-- The Order Date and Ship Date columns display dates in YYYY-MM-DD format,
+-- confirming the expected date representation after conversion.
+-- This inspection confirmed that regional filtering works and that
+-- the dataset contains useful information for further geographical
+-- and sales performance analysis.
