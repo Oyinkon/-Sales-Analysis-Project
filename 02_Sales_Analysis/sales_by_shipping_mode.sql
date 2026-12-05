@@ -34,4 +34,22 @@ GROUP BY `Ship Mode`
 ORDER BY total_revenue DESC;
 
 -- INSIGHT:
--- To be completed after reviewing the query results.
+-- Sales were grouped by `Ship Mode` and ranked by total revenue
+-- in descending order. A window function was used to calculate
+-- each shipping mode's percentage contribution to total revenue.
+--
+-- `Standard Class` recorded the strongest performance, accounting
+-- for 43 of the 72 orders (59.72%) and generating 21,699.97 in revenue,
+-- representing 75.85% of total revenue. It also recorded the highest
+-- average order value (AOV) at 504.65.
+--
+-- `Second Class` ranked second in revenue, generating 3,644.79
+-- (12.74%) from 19 orders, with an AOV of 191.83.
+--
+-- `First Class` ranked third in revenue, generating 3,265.18
+-- (11.41%) from 10 orders, with an AOV of 326.52.
+--
+-- Although `Second Class` handled more orders than `First Class`,
+-- `First Class` recorded a higher average order value.
+-- Overall, `Standard Class` generated the largest revenue contribution
+-- and had the highest AOV among the shipping modes.
