@@ -36,4 +36,29 @@ ORDER BY total_orders DESC, total_sales DESC
 LIMIT 10;
 
 -- INSIGHT:
--- To be completed after reviewing the query results.
+-- The top 10 customers were ranked by total orders in descending
+-- order, with total sales used as the secondary ranking criterion.
+--
+-- Only 3 customers placed multiple orders, with 2 orders each.
+-- All three belonged to the Consumer segment:
+-- Tracy Blumstein (TB-21520) generated 3,341.63 in sales,
+-- Joel Eaton (JE-15745) generated 1,021.06, and
+-- Patrick O'Donnell (PO-18865) generated 513.92.
+-- Together, these customers accounted for all 3 repeat orders
+-- beyond the first order placed by each customer.
+--
+-- However, the highest individual customer revenue came from
+-- Brosina Hoffman (BH-11710), a one-time Consumer customer,
+-- who generated 3,714.30 from a single order.
+--
+-- Other high-revenue customers included Corporate customers
+-- Gene Hale (1,288.46) and Brendan Sweed (1,280.99),
+-- as well as Home Office customer Steve Nguyen (1,228.95).
+--
+-- The top 10 customers represented approximately 14.49%
+-- of the 69 unique customers but generated 15,473.05,
+-- accounting for 54.08% of total revenue (28,609.94).
+--
+-- Overall, the results show that a relatively small group
+-- of customers contributed more than half of total revenue,
+-- while repeat purchasing was limited to three Consumer customers.
