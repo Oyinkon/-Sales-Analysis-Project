@@ -48,5 +48,14 @@ MODIFY COLUMN `Ship Date` DATE;
 SELECT *
 FROM train_cleaning;
 
+
 -- INSIGHT:
--- To be completed after reviewing the results.
+-- The `Order Date` and `Ship Date` columns were initially stored as text
+-- rather than native SQL DATE values.
+-- The STR_TO_DATE() function was used to convert the day-first date format
+-- (%d/%m/%Y) into valid SQL dates.
+-- Both columns were then changed to the DATE data type to support accurate
+-- date calculations, chronological sorting, and time-based sales analysis.
+-- This also allows the calculation of shipping duration.
+-- Any values that failed conversion should be identified and investigated.
+
