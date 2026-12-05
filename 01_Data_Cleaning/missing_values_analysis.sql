@@ -39,4 +39,11 @@ SELECT
 FROM train_cleaning;
 
 -- INSIGHT:
--- To be completed after reviewing the query results.
+-- All 18 columns in `train_cleaning` were checked for missing values
+-- using a summary query with SUM(CASE WHEN ...).
+-- The checks included IS NULL and TRIM(column) = '' to identify
+-- NULL values and blank or whitespace-only entries.
+-- Every missing-value count returned 0, confirming that no missing
+-- or blank values were found in the columns examined.
+-- Therefore, no missing-value imputation or removal of rows due
+-- to missing data is required before further analysis.
